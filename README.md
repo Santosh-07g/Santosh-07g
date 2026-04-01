@@ -1,4 +1,3 @@
-# Santosh
 <h1 align="center">Hi 👋, I'm Santosh Gurkhe</h1>
 <h3 align="center">Aspiring Full Stack Developer from India 🚀</h3>
 
